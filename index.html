@@ -6,84 +6,106 @@
 <meta name="robots" content="noindex">
 <title>Skills — qué ofrezco</title>
 <style>
-:root{--bg:#f6f4ef;--card:#fff;--ink:#171717;--mut:#66635c;--line:#dedad0;--acc:#0f6b52}
-@media(prefers-color-scheme:dark){:root{--bg:#121311;--card:#1b1d1a;--ink:#edebe5;--mut:#a5a298;--line:#30332e;--acc:#5fd0a9}}
+:root{--bg:#f4f2ec;--card:#fff;--ink:#141414;--mut:#4f4c46;--line:#d9d5ca;--acc:#0b5c45;--chip:#e3f1ea}
+@media(prefers-color-scheme:dark){:root{--bg:#101210;--card:#1a1d1a;--ink:#f2f0ea;--mut:#c2bfb5;--line:#333731;--acc:#6fdcb5;--chip:#183328}}
 *{box-sizing:border-box}
-body{margin:0 auto;max-width:960px;padding:32px 18px 64px;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
-h1{font-size:2.2rem;margin:0}
-h2{margin:40px 0 12px;font-size:1.3rem}
-p{color:var(--mut)}
-nav a{margin-right:14px}
+html{scroll-behavior:smooth}
+body{margin:0 auto;max-width:1040px;padding:32px 20px 80px;font:17px/1.6 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1{font-size:2.6rem;margin:0;line-height:1.1}
+h2{margin:56px 0 4px;font-size:1.6rem;scroll-margin-top:130px;border-bottom:3px solid var(--acc);padding-bottom:6px}
+h3{margin:24px 0 10px}
+p{color:var(--mut);margin:8px 0 16px}
 a{color:var(--acc)}
-ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
-li strong{display:block}
-li span{display:block;color:var(--mut);font-size:.92rem}
-li b{display:block;color:var(--acc);font-size:.92rem;margin-top:6px}
+.bar{position:sticky;top:0;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);z-index:1}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);text-decoration:none;font-size:.95rem}
+input{width:100%;margin-top:10px;padding:10px 14px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px}
+ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px}
+li strong,li>a{font-size:1.12rem;font-weight:700}
+li span{color:var(--mut)}
+li small{font-size:.95rem}
+li b{margin-top:auto;align-self:flex-start;background:var(--chip);color:var(--acc);border-radius:8px;padding:3px 10px;font-size:.92rem}
+.big{grid-template-columns:1fr}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <h1>Skills</h1>
 <p>Todo lo que ofrezco y dónde ofrecerlo. Los precios son de referencia para arrancar.</p>
-<nav><a href="#servicios">Servicios</a><a href="#mensual">Mensuales</a><a href="#extra">Otros ingresos</a><a href="#plataformas">Plataformas</a></nav>
+<div class="bar"><nav><a href="#grandes">Proyectos grandes</a><a href="#servicios">Servicios</a><a href="#mensual">Mensuales</a><a href="#extra">Otros ingresos</a><a href="#plataformas">Plataformas</a></nav>
+<input id="q" type="search" placeholder="Buscar: reels, web, Gumroad..." aria-label="Buscar"></div>
+
+<h2 id="grandes">Proyectos más grandes</h2>
+<p>Tardan más en dar plata, pero pueden crecer solos.</p>
+<ul class="big">
+<li><strong>Canal de videos con IA</strong><span>Videos generados con IA y voz de ElevenLabs.</span><small>Elegir un solo tema y aportar algo propio en cada video. El contenido repetitivo o en masa no se monetiza. Revisar que el plan de ElevenLabs permita uso comercial.</small><small><strong>Primer paso:</strong> definir el tema y publicar 10 videos cortos.</small><b>Ingreso: monetización, afiliados y clientes</b></li>
+<li><strong>App de rutinas para mamás en 30 minutos</strong><span>Entrenamientos cortos para hacer en casa, con seguimiento.</span><small>Incluir aviso de salud y pedir alta médica en posparto.</small><small><strong>Primer paso:</strong> probar 4 semanas de rutinas con 5 mamás antes de programar la app.</small><b>Ingreso: suscripción mensual</b></li>
+<li><strong>Rutinas personalizadas y productos en Gumroad</strong><span>Planes a medida, guías y plantillas.</span><small>Gumroad casi no trae gente: hay que llevarla con videos cortos, un recurso gratis y recomendaciones de clientes.</small><small><strong>Primer paso:</strong> ofrecer 5 rutinas a conocidos y pedirles opinión.</small><b>Ingreso: por venta o mensual</b></li>
+</ul>
 
 <h2 id="servicios">Servicios por proyecto</h2>
 <ul>
-<li><strong>Webs y landings</strong><span>Diseño, desarrollo y publicación</span><b>A presupuestar</b></li>
-<li><strong>Menú o catálogo con QR</strong><span>Online y fácil de actualizar</span><b>US$60–120</b></li>
-<li><strong>Tiendas online</strong><span>Armado y carga de productos</span><b>A presupuestar</b></li>
-<li><strong>Apps, paneles y reservas</strong><span>Sistemas a medida y gestión de clientes</span><b>A presupuestar</b></li>
-<li><strong>Reels y videos</strong><span>Con fotos o clips del cliente, textos, subtítulos y música</span><b>6 reels: US$120–250</b></li>
-<li><strong>Videos de propiedades</strong><span>Para inmobiliarias, a partir de fotos</span><b>US$20–50 por propiedad</b></li>
-<li><strong>Clips para streamers y podcasts</strong><span>Verticales con subtítulos</span><b>8 clips: US$60</b></li>
-<li><strong>Bot de WhatsApp</strong><span>Consultas, precios y turnos. El servicio de WhatsApp puede tener costo aparte</span><b>US$100 + mensual</b></li>
-<li><strong>Automatizaciones</strong><span>Formularios, planillas, avisos, presupuestos</span><b>A presupuestar</b></li>
-<li><strong>Ficha de Google y reseñas</strong><span>Perfil en Maps y QR de reseñas</span><b>US$50–80</b></li>
-<li><strong>Paneles de datos</strong><span>Ventas y stock</span><b>A presupuestar</b></li>
-<li><strong>Diseño</strong><span>Logos, afiches, presentaciones</span><b>A presupuestar</b></li>
-<li><strong>Traducciones</strong><span>Webs y cartas en inglés y portugués</span><b>A presupuestar</b></li>
-<li><strong>CVs y portfolios</strong><span>Para particulares</span><b>A presupuestar</b></li>
+<li><strong>Webs y landings</strong><span>Diseño, desarrollo y publicación</span><small>Para negocios que no tienen web o la tienen vieja.</small><b>A presupuestar</b></li>
+<li><strong>Menú o catálogo con QR</strong><span>Online y fácil de actualizar</span><small>El cliente escanea y ve precios al día desde el celular.</small><b>US$60–120</b></li>
+<li><strong>Tiendas online</strong><span>Armado y carga de productos</span><small>Para vender productos sin depender de mensajes privados.</small><b>A presupuestar</b></li>
+<li><strong>Apps, paneles y reservas</strong><span>Sistemas a medida y gestión de clientes</span><small>Para ordenar turnos, clientes y tareas en un solo lugar.</small><b>A presupuestar</b></li>
+<li><strong>Reels y videos</strong><span>Con fotos o clips del cliente, textos, subtítulos y música</span><small>El negocio manda su material y recibe piezas listas para publicar.</small><b>6 reels: US$120–250</b></li>
+<li><strong>Videos de propiedades</strong><span>Para inmobiliarias, a partir de fotos</span><small>Un recorrido corto que muestra la propiedad tal como es.</small><b>US$20–50 por propiedad</b></li>
+<li><strong>Clips para streamers y podcasts</strong><span>Verticales con subtítulos</span><small>Los mejores momentos de un video largo, listos para redes.</small><b>8 clips: US$60</b></li>
+<li><strong>Bot de WhatsApp</strong><span>Consultas, precios y turnos. El servicio de WhatsApp puede tener costo aparte</span><small>Responde lo repetido aunque nadie esté mirando el teléfono.</small><b>US$100 + mensual</b></li>
+<li><strong>Automatizaciones</strong><span>Formularios, planillas, avisos, presupuestos</span><small>Quita tareas manuales que se hacen todas las semanas.</small><b>A presupuestar</b></li>
+<li><strong>Ficha de Google y reseñas</strong><span>Perfil en Maps y QR de reseñas</span><small>Ayuda a que el local aparezca y genere confianza.</small><b>US$50–80</b></li>
+<li><strong>Paneles de datos</strong><span>Ventas y stock</span><small>Gráficos claros para decidir qué reponer y qué se vende.</small><b>A presupuestar</b></li>
+<li><strong>Diseño</strong><span>Logos, afiches, presentaciones</span><small>Piezas con una misma identidad para redes e impresión.</small><b>A presupuestar</b></li>
+<li><strong>Traducciones</strong><span>Webs y cartas en inglés y portugués</span><small>Para atender turistas; conviene revisar antes de entregar.</small><b>A presupuestar</b></li>
+<li><strong>CVs y portfolios</strong><span>Para particulares</span><small>Para quien busca trabajo y quiere presentarse mejor.</small><b>A presupuestar</b></li>
 </ul>
 
 <h2 id="mensual">Cobros mensuales (prioridad)</h2>
 <ul>
-<li><strong>Mantenimiento web</strong><span>Cambios, textos y arreglos</span></li>
-<li><strong>Posicionamiento en Google</strong><span>Revisión, textos, páginas nuevas e informe</span></li>
-<li><strong>Contenido para redes</strong><span>Calendario, textos, placas y reels</span></li>
-<li><strong>Bot y automatizaciones</strong><span>Soporte y ajustes</span><b>Desde US$30–60</b></li>
+<li><strong>Mantenimiento web</strong><span>Cambios, textos y arreglos</span><small>El cliente pide cambios y no toca nada técnico.</small></li>
+<li><strong>Posicionamiento en Google</strong><span>Revisión, textos, páginas nuevas e informe</span><small>Mejoras de a poco para aparecer en más búsquedas.</small></li>
+<li><strong>Contenido para redes</strong><span>Calendario, textos, placas y reels</span><small>Un mes de publicaciones planificado y armado.</small></li>
+<li><strong>Bot y automatizaciones</strong><span>Soporte y ajustes</span><small>Que lo instalado siga funcionando y al día.</small><b>Desde US$30–60</b></li>
 </ul>
 
 <h2 id="extra">Otros ingresos</h2>
 <ul>
-<li><strong>Eventos PDE</strong><span>Destacados pagos y sponsors de verano</span></li>
-<li><strong>Planes de entrenamiento online</strong><span>Seguimiento mensual</span></li>
-<li><strong>Mis apps por suscripción</strong><span>CRM, gestión de equipos, app de dojo</span></li>
-<li><strong>Plantillas</strong><span>Webs, planillas, Notion</span></li>
-<li><strong>Afiliados</strong><span>Comisión por recomendar herramientas</span></li>
-<li><strong>Stock</strong><span>Fotos y videos con la GoPro</span></li>
-<li><strong>Cuenta propia</strong><span>Contenido que sirva de vidriera</span></li>
+<li><strong>Eventos PDE</strong><span>Destacados pagos y sponsors de verano</span><small>Cobrar por dar más visibilidad en la agenda.</small></li>
+<li><strong>Planes de entrenamiento online</strong><span>Seguimiento mensual</span><small>Rutinas a medida, sin horarios presenciales.</small></li>
+<li><strong>Mis apps por suscripción</strong><span>CRM, gestión de equipos, app de dojo</span><small>Cobrar todos los meses por algo ya construido.</small></li>
+<li><strong>Plantillas</strong><span>Webs, planillas, Notion</span><small>Se arman una vez y se venden muchas.</small></li>
+<li><strong>Afiliados</strong><span>Comisión por recomendar herramientas</span><small>Ingreso extra cuando alguien compra con mi enlace.</small></li>
+<li><strong>Stock</strong><span>Fotos y videos con la GoPro</span><small>Material propio que puede seguir generando regalías.</small></li>
+<li><strong>Cuenta propia</strong><span>Contenido que sirva de vidriera</span><small>Muestra lo que sé hacer y atrae clientes.</small></li>
 </ul>
 
 <h2 id="plataformas">Plataformas para llegar a más gente</h2>
 <p>Antes de registrarse, revisar comisiones, requisitos y cómo se cobra desde Uruguay.</p>
 <h3>Freelance</h3>
 <ul>
-<li><a href="https://www.workana.com" target="_blank" rel="noopener">Workana</a><span>En español, enfocada en Latinoamérica</span></li>
-<li><a href="https://www.upwork.com" target="_blank" rel="noopener">Upwork</a><span>Proyectos en inglés y dólares</span></li>
-<li><a href="https://www.fiverr.com" target="_blank" rel="noopener">Fiverr</a><span>Publicás servicios cerrados y te compran</span></li>
-<li><a href="https://www.freelancer.com" target="_blank" rel="noopener">Freelancer.com</a><span>Proyectos y concursos</span></li>
-<li><a href="https://contra.com" target="_blank" rel="noopener">Contra</a><span>Portfolio y proyectos independientes</span></li>
-<li><a href="https://www.peopleperhour.com" target="_blank" rel="noopener">PeoplePerHour</a><span>Proyectos, sobre todo del Reino Unido</span></li>
-<li><a href="https://www.soyfreelancer.com" target="_blank" rel="noopener">SoyFreelancer</a><span>En español</span></li>
-<li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a><span>Contactos directos con empresas</span></li>
+<li><a href="https://www.workana.com" target="_blank" rel="noopener">Workana</a><span>En español, enfocada en Latinoamérica</span><small>Buen primer paso para conseguir reseñas.</small></li>
+<li><a href="https://www.upwork.com" target="_blank" rel="noopener">Upwork</a><span>Proyectos en inglés y dólares</span><small>Más competencia; conviene postular a pocos y bien elegidos.</small></li>
+<li><a href="https://www.fiverr.com" target="_blank" rel="noopener">Fiverr</a><span>Publicás servicios cerrados y te compran</span><small>Sirve para servicios chicos y claros.</small></li>
+<li><a href="https://www.freelancer.com" target="_blank" rel="noopener">Freelancer.com</a><span>Proyectos y concursos</span><small>Mucho volumen; filtrar bien antes de postular.</small></li>
+<li><a href="https://contra.com" target="_blank" rel="noopener">Contra</a><span>Portfolio y proyectos independientes</span><small>Sirve además como segunda vidriera.</small></li>
+<li><a href="https://www.peopleperhour.com" target="_blank" rel="noopener">PeoplePerHour</a><span>Proyectos, sobre todo del Reino Unido</span><small>Alternativa para sumar proyectos en inglés.</small></li>
+<li><a href="https://www.soyfreelancer.com" target="_blank" rel="noopener">SoyFreelancer</a><span>En español</span><small>Otra opción para el mercado hispano.</small></li>
+<li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a><span>Contactos directos con empresas</span><small>Para llegar a quien decide en una empresa.</small></li>
 </ul>
 <h3>Vender productos</h3>
 <ul>
-<li><a href="https://gumroad.com" target="_blank" rel="noopener">Gumroad</a><span>Plantillas y guías</span></li>
-<li><a href="https://www.etsy.com" target="_blank" rel="noopener">Etsy</a><span>Plantillas y diseños digitales</span></li>
-<li><a href="https://creativemarket.com" target="_blank" rel="noopener">Creative Market</a><span>Recursos de diseño</span></li>
-<li><a href="https://contributor.stock.adobe.com" target="_blank" rel="noopener">Adobe Stock</a><span>Fotos y videos</span></li>
-<li><a href="https://www.pond5.com" target="_blank" rel="noopener">Pond5</a><span>Video de stock</span></li>
+<li><a href="https://gumroad.com" target="_blank" rel="noopener">Gumroad</a><span>Plantillas y guías</span><small>Cobra y entrega solo; las visitas las tengo que llevar yo.</small></li>
+<li><a href="https://www.etsy.com" target="_blank" rel="noopener">Etsy</a><span>Plantillas y diseños digitales</span><small>Tiene buscador propio y compradores activos.</small></li>
+<li><a href="https://creativemarket.com" target="_blank" rel="noopener">Creative Market</a><span>Recursos de diseño</span><small>Pide buena presentación de cada recurso.</small></li>
+<li><a href="https://contributor.stock.adobe.com" target="_blank" rel="noopener">Adobe Stock</a><span>Fotos y videos</span><small>Para cuando tenga material de la GoPro.</small></li>
+<li><a href="https://www.pond5.com" target="_blank" rel="noopener">Pond5</a><span>Video de stock</span><small>Segunda salida para el mismo material.</small></li>
 </ul>
+<script>
+const q = document.getElementById('q');
+const norm = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+q.oninput = () => document.querySelectorAll('li').forEach(li => li.hidden = !norm(li.textContent).includes(norm(q.value)));
+</script>
 </body>
 </html>
